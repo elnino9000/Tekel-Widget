@@ -30,19 +30,20 @@ jobs:
         run: gradle assembleDebug --no-daemon --stacktrace
 
       - name: APK'yı hazırla
-        run: cp app/build/outputs/apk/debug/app-debug.apk tekel-widget.apk
+        run: cp app/build/outputs/apk/debug/app-debug.apk tekel-hesabi.apk
 
       - uses: actions/upload-artifact@v4
         with:
-          name: tekel-widget
-          path: tekel-widget.apk
+          name: tekel-hesabi
+          path: tekel-hesabi.apk
 
       - name: Release olarak yayınla
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           gh release delete tekel-widget-son --yes --cleanup-tag || true
-          gh release create tekel-widget-son tekel-widget.apk \
+          gh release delete tekel-hesabi-son --yes --cleanup-tag || true
+          gh release create tekel-hesabi-son tekel-hesabi.apk \
             --target "$GITHUB_SHA" \
-            --title "Tekel Widget (son sürüm)" \
-            --notes "Telefondan indirip kur: tekel-widget.apk"
+            --title "Tekel hesabı (son sürüm)" \
+            --notes "Telefondan indirip kur: tekel-hesabi.apk"

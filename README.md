@@ -1,5 +1,5 @@
-# Tekel Widget
+# Tekel hesabı
 
-Ana ekrandan "Tekel hesabı" sayfasını açan Android widget'ı. Üç düğmesi var: Mal kağıdı, Gün sonu slipi, Fiyatlar.
+"Tekel hesabı" sayfasını açan Android uygulaması. Simgeye basılı tutunca Mal kağıdı, Gün sonu ve Fiyatlar kısayolları çıkar.
 
-APK, Releases bölümündeki son sürümden iner: `tekel-widget.apk`
+APK, Releases bölümündeki son sürümden iner: `tekel-hesabi.apk`
