@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="mal" android:enabled="true" android:icon="@drawable/ic_mal" android:shortcutShortLabel="@string/mal">
+        <intent android:action="android.intent.action.VIEW" android:data="bolum:mal" android:targetClass="com.tekel.widget.MainActivity" android:targetPackage="com.tekel.hesap" />
+    </shortcut>
+    <shortcut android:shortcutId="slip" android:enabled="true" android:icon="@drawable/ic_slip" android:shortcutShortLabel="@string/slip">
+        <intent android:action="android.intent.action.VIEW" android:data="bolum:slip" android:targetClass="com.tekel.widget.MainActivity" android:targetPackage="com.tekel.hesap" />
+    </shortcut>
+    <shortcut android:shortcutId="fiyat" android:enabled="true" android:icon="@drawable/ic_fiyat" android:shortcutShortLabel="@string/fiyat">
+        <intent android:action="android.intent.action.VIEW" android:data="bolum:fiyat" android:targetClass="com.tekel.widget.MainActivity" android:targetPackage="com.tekel.hesap" />
+    </shortcut>
+</shortcuts>

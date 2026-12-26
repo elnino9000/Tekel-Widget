@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tekel hesabı</string>
+    <string name="mal">Mal kağıdı</string>
+    <string name="slip">Gün sonu</string>
+    <string name="slip_uzun">Gün sonu slipi</string>
+    <string name="fiyat">Fiyatlar</string>
+    <string name="acilamadi">Sayfa açılamadı. Claude uygulaması ya da Chrome gerekli.</string>
+</resources>

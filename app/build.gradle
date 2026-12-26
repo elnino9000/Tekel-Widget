@@ -1,0 +1,46 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+def runNo = (System.getenv("GITHUB_RUN_NUMBER") ?: "1").toInteger()
+
+android {
+    namespace 'com.tekel.widget'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.tekel.hesap"
+        minSdk 26
+        targetSdk 34
+        versionCode runNo
+        versionName "v${runNo}"
+    }
+
+    signingConfigs {
+        tekel {
+            storeFile file('tekel.keystore')
+            storePassword 'android'
+            keyAlias 'tekel'
+            keyPassword 'android'
+        }
+    }
+
+    buildTypes {
+        debug {
+            signingConfig signingConfigs.tekel
+        }
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.tekel
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    kotlinOptions {
+        jvmTarget = '17'
+    }
+}
